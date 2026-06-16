@@ -59,6 +59,11 @@ lista = [0, 4, 2, 5, 1, 9, 8, 7, 6, 3]
 print(lista)
 lista = quicksort(lista)
 print(lista)
+
+lista_dezenas = [100, 80, 90, 50, 10, 20, 60, 70, 30, 40]
+print(lista_dezenas)
+lista_dezenas = quicksort(lista_dezenas)
+print(lista_dezenas)
 '''
 comandos git
 git init
