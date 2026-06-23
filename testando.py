@@ -64,20 +64,4 @@ lista_dezenas = [100, 80, 90, 50, 10, 20, 60, 70, 30, 40]
 print(lista_dezenas)
 lista_dezenas = quicksort(lista_dezenas)
 print(lista_dezenas)
-'''
-comandos git
-git init
-git add
-git restore
-git commit 
-git diff
-git log
-git status
-git branch
-git checkout -b 
-git merge (ramificação)
-git remote add (origin) (url)
-git push (origin) (ramificação)
-git pull (origin) (ramificação)
-git fetch
-'''
+
